@@ -21,6 +21,10 @@ The runtime is based on the open-source [OpenVDB](https://github.com/AcademySoft
 
 PicoGK 2.x will continue to receive maintenance and bug fixes, while new architectural development takes place in PicoGK.Core.
 
+## Citation
+
+If you use PicoGK in published work, please cite it using the metadata in [CITATION.cff](https://github.com/leap71/PicoGK/blob/main/CITATION.cff) and include the PicoGK version you used.
+
 ## License
 
 PicoGK was originally developed by Lin Kayser and is maintained by [LEAP 71](https://leap71.com/).
